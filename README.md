@@ -44,4 +44,8 @@
 - [LinkedIn](https://linkedin.com/in/bharath-p-18892a432)
 - [Portfolio](https://bharath23243005.github.io)
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=bharath23243005&show_icons=true&theme=github_dark&hide_border=true)
+
 ⭐ Always learning and building new things!

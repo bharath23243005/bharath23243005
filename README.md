@@ -1,20 +1,23 @@
-<!-- NAVY BLUE HEADER -->
+
+<!-- NAVY BLUE ANIMATED HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020B1C,50:102A56,100:2471A3&height=210&section=header&text=BHARATH%20P&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020B1C,50:102A56,100:2471A3&height=220&section=header&text=BHARATH%20P&fontSize=60&fontColor=FFFFFF&animation=twinkling&fontAlignY=38"/>
 </p>
 
-<!-- PROFILE PHOTO -->
+<!-- ROUND PROFILE PHOTO -->
 <p align="center">
-  <img src="./bh.png" width="200" height="200" alt="Bharath Profile Photo"/>
+  <img src="./bh.png" width="190" height="190" alt="Bharath Profile Photo"/>
 </p>
 
 <h2 align="center">Artificial Intelligence & Data Science Engineer</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=23&pause=1000&color=5DADE2&center=true&vCenter=true&width=700&height=60&lines=Welcome+To+My+GitHub+Profile!;Artificial+Intelligence+Engineer;Machine+Learning+Enthusiast;Python+Developer;Data+Analytics+Enthusiast" alt="Typing Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=5DADE2&center=true&vCenter=true&width=750&height=60&lines=Welcome+To+My+GitHub+Profile!;Artificial+Intelligence+Engineer;Machine+Learning+Enthusiast;Python+Developer;Data+Analytics+Enthusiast" alt="Typing Animation"/>
 </p>
 
-<p align="center">📍 Kallakurichi, Tamil Nadu, India</p>
+<p align="center">
+  📍 Kallakurichi, Tamil Nadu, India
+</p>
 
 ---
 
@@ -26,6 +29,8 @@
 - 💻 Basic knowledge of Python, Java and SQL.
 - 🌱 Continuously learning new technologies.
 - 🎯 Aspiring AI Engineer.
+
+---
 
 ## 🛠️ TECHNICAL SKILLS
 
@@ -48,7 +53,7 @@
 | Project | Description |
 |---|---|
 | 🏥 AI Disease Prediction | Healthcare prediction using Machine Learning |
-| 🎬 Movie Recommendation | Movie recommendation using Python and Gradio |
+| 🎬 Movie Recommendation | Python and Gradio |
 | 🌿 Plant Disease Identification | Plant disease classification |
 | 🏠 House Price Prediction | House price prediction using ML |
 
@@ -57,12 +62,12 @@
 ## 📊 GITHUB STATISTICS
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=bharath23243005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020B1C"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharath23243005&layout=compact&theme=tokyonight&hide_border=true&bg_color=020B1C"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=bharath23243005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020B1C&title_color=5DADE2&icon_color=5DADE2"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharath23243005&layout=compact&theme=tokyonight&hide_border=true&bg_color=020B1C&title_color=5DADE2"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=bharath23243005&theme=tokyonight&hide_border=true&background=020B1C"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=bharath23243005&theme=tokyonight&hide_border=true&background=020B1C"/>
 </p>
 
 ---
@@ -93,7 +98,7 @@
 
 <h3 align="center">⭐ KEEP LEARNING | KEEP BUILDING | KEEP GROWING ⭐</h3>
 
-<!-- NAVY BLUE FOOTER -->
+<!-- NAVY BLUE ANIMATED FOOTER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2471A3,50:102A56,100:020B1C&height=130&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2471A3,50:102A56,100:020B1C&height=140&section=footer"/>
 </p>
